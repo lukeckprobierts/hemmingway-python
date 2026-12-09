@@ -94,6 +94,10 @@ PYTHONPATH=src python3 -m unittest discover -s tests
 - [Speed Benchmarks](https://cloud.hemmingway.io/benchmarks/) — Live throughput & TTFT comparisons (`qwen4-35b` at 1,500 tok/s)
 - [Qwen4 35B Native FP8 Specs](https://cloud.hemmingway.io/models/qwen4-35b-fp8/) — 1M context, 64k output, and `$0.06/1M` prompt caching
 - [Qwen4 35B Benchmark Dataset (Hugging Face)](https://huggingface.co/datasets/HemmingwayAI/qwen4-35b-bench-results) — Public benchmark runs & raw results
+- [BYOK Config Generator](https://cloud.hemmingway.io/tools/byok-config-generator/) — Ready-to-paste configs for editors, CLI coding agents, and OpenAI-compatible SDKs
+- [MCP Config Generator](https://cloud.hemmingway.io/tools/mcp-config-generator/) — Ready-to-paste MCP client configs for Claude Desktop, Cursor, Cline, Windsurf, Zed, and VS Code
+- [Prompt Caching Savings Calculator](https://cloud.hemmingway.io/tools/prompt-caching-calculator/) — Estimate multi-turn coding-agent prompt caching savings on `qwen4-35b` and `hemmingway-1.5`
+- [LLM Throughput & Latency Calculator](https://cloud.hemmingway.io/tools/llm-throughput-calculator/) — Compare wall-clock decode time at 1,500 tok/s (`qwen4-35b`) vs standard 75 tok/s endpoints
 
 ## License
 
