@@ -88,6 +88,13 @@ asyncio.run(main())
 PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
+## Guides & Benchmarks
+
+- [Integration Guides](https://cloud.hemmingway.io/guides/) — OpenAI SDK, OpenAI Agents SDK, Vercel AI SDK, LangChain, Cursor, Cline, SillyTavern
+- [Speed Benchmarks](https://cloud.hemmingway.io/benchmarks/) — Live throughput & TTFT comparisons (`qwen4-35b` at 1,500 tok/s)
+- [Qwen4 35B Native FP8 Specs](https://cloud.hemmingway.io/models/qwen4-35b-fp8/) — 1M context, 64k output, and `$0.06/1M` prompt caching
+- [Qwen4 35B Benchmark Dataset (Hugging Face)](https://huggingface.co/datasets/HemmingwayAI/qwen4-35b-bench-results) — Public benchmark runs & raw results
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
