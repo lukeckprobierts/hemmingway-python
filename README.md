@@ -96,6 +96,8 @@ PYTHONPATH=src python3 -m unittest discover -s tests
 - [Qwen4 35B Benchmark Dataset (Hugging Face)](https://huggingface.co/datasets/HemmingwayAI/qwen4-35b-bench-results) — Public benchmark runs & raw results
 - [BYOK Config Generator](https://cloud.hemmingway.io/tools/byok-config-generator/) — Ready-to-paste configs for editors, CLI coding agents, and OpenAI-compatible SDKs
 - [MCP Config Generator](https://cloud.hemmingway.io/tools/mcp-config-generator/) — Ready-to-paste MCP client configs for Claude Desktop, Cursor, Cline, Windsurf, Zed, and VS Code
+- [OpenAI cURL, Node & Python Generator](https://cloud.hemmingway.io/tools/openai-curl-generator/) — Generate ready-to-run cURL, Node.js `fetch`, and Python SDK commands for streaming SSE, strict JSON output, and tool calling
+- [Anthropic-to-OpenAI Payload & SDK Migrator](https://cloud.hemmingway.io/tools/anthropic-to-openai-migrator/) — Convert Anthropic `/v1/messages` payloads and tool schemas into OpenAI Chat Completions JSON, Node.js, Python, and cURL
 - [Prompt Caching Savings Calculator](https://cloud.hemmingway.io/tools/prompt-caching-calculator/) — Estimate multi-turn coding-agent prompt caching savings on `qwen4-35b` and `hemmingway-1.5`
 - [LLM Throughput & Latency Calculator](https://cloud.hemmingway.io/tools/llm-throughput-calculator/) — Compare wall-clock decode time at 1,500 tok/s (`qwen4-35b`) vs standard 75 tok/s endpoints
 
